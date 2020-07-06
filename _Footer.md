@@ -1,0 +1,1 @@
+Career development. Integrity/ethics Analytic  intelligence Sense of urgency Willingness to ask for help Decision making Ability to simplify Creative Questioning approach Leadership Openness Communications skills Based on Data
